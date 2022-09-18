@@ -1,8 +1,6 @@
-# Advanced Running
-
 Similar to running serially in test suites, you can also chain `threaded` or `daemonized!`.
 
-## Threaded
+# Threaded
 Threaded working will spawn a worker thread per queue.
 
 Use threaded working for task queues that should only run while the main application is running. This includes the usual
@@ -19,7 +17,7 @@ scheduler.work.threaded(timeout: 5)
 scheduler.work(:greeting, :reminders).threaded
 ```
 
-## Daemonized
+# Daemonized
 Daemonized working **consumes the current process** and then proceeds with threaded working in the new daemon.
 
 Use daemonized working for production environments, especially in conjunction with daemon monitors
