@@ -1,4 +1,4 @@
-Here is a Monit config file guideline template. This is heavily dependent on your situation, so you're on your own to figure the details out.
+Here is a [Monit](https://mmonit.com/monit/documentation/monit.html) config file guideline template. This is heavily dependent on your situation, so you're on your own to figure the details out.
 
 1. Replace the references to `my-app` with your app name. Use only alphanumerics, dash, and underscore.
 2. The pidfile must perfectly match the path defined in your rake task, or else you will get a Monit status of `Execution failed | Does not exist`
