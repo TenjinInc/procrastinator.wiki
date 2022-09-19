@@ -32,6 +32,8 @@ check process procrastinator-my-app
 ## Troubleshooting
 
 * Make sure the pid file matches
-* Make sure the uid that runs the daemon has permissions to access all the code, bundle, and bundle config used in the task. This can show up as bundler load errors where it cannot find a required gem but it is installed.
+* Make sure the uid that runs the daemon has permissions to access all the code, bundle, and bundle config used in the task.
+   * This can show up as bundler load errors where it cannot find a required gem but it is installed.
+   * Possibly helpful bash command: `find /var/www/my-app/* -not -user my-app`
 * Check the /var/log/monit.log file for errrors. 
 * Check the procrastinator.log file for errors (usually in your application directory ./log/)
