@@ -5,6 +5,7 @@ Here is a [Monit](https://mmonit.com/monit/documentation/monit.html) config file
 3. You may want to change the `uid` and/or `gid` to a more general user/group like `www-data` if you are not using the recommended one-user-per-application style.
 4. Debian-family distributions (Ubuntu, PopOS, Mint, Debian, etc), keep Monit application config files in `/etc/monit/conf-available/` with a symlink to it in `/etc/monit/conf-enabled/`.
 5. This is using `bash --login` to cause chruby to be loaded. If you do not use chruby, you may be able to simplify this step, but will need to provide absolute paths to everything. 
+6. You can alternatively replace the start/stop commands with a path to custom-written shell script. This may be necessary/better if you need to set environment variables.
 
 `/etc/monit/conf-available/procrastinator-my-app.conf`
 ```
